@@ -21,4 +21,4 @@ Track 1: Healthy & Empowered Villages – Disaster preparedness and emergency re
 | `data/` | Tanishqa & Shreya | villages.csv, people.csv, risk_replay.csv |
 
 ## Team
-Priyanshi Goyal (Lead) · Shreya Pankaj · Aryan Rath · Tanishqa Jaiswal
+Priyanshi Goyal (Lead) · Aryan Rath · Shreya Pankaj · Tanishqa Jaiswal
