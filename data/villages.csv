@@ -1,0 +1,11 @@
+village_id,name,district,lat,lon,population
+V01,Kantilo,Nayagarh,20.36,85.19,2400
+V02,Ghatgaon,Keonjhar,21.41,85.88,3200
+V03,Champua,Keonjhar,22.07,85.67,2800
+V04,Baliapal,Balasore,21.65,87.28,4100
+V05,Nilagiri,Balasore,21.46,86.77,2950
+V06,Bangriposi,Mayurbhanj,22.15,86.54,2100
+V07,Udala,Mayurbhanj,21.57,86.56,3500
+V08,Bhanjanagar,Ganjam,19.93,84.58,4800
+V09,Aska,Ganjam,19.61,84.66,3900
+V10,Begunia,Khordha,20.2,85.46,2650
