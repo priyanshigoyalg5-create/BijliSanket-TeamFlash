@@ -12,9 +12,17 @@
     <span>Lightning risk – live dashboard</span>
   </header>
   <div id="container">
+  <div id="left">
+    <div id="controls">
+      <button id="playBtn">▶ Play</button>
+      <input type="range" id="timeSlider" min="0" max="0" value="0">
+      <span id="timeLabel">--:--</span>
+      <span class="legend"><b class="dot red"></b> High <b class="dot orange"></b> Watch <b class="dot green"></b> Low</span>
+    </div>
     <div id="map"></div>
-    <div id="panel"><p>Alert panel (Tanishqa)</p></div>
   </div>
+  <div id="panel"><p>Alert panel (Tanishqa)</p></div>
+</div>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="app.js"></script>
   <script src="panel.js"></script>
