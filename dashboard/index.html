@@ -21,7 +21,110 @@
     </div>
     <div id="map"></div>
   </div>
-  <div id="panel"><p>Alert panel (Tanishqa)</p></div>
+  <div id="panel">
+    <style>
+    #panel {
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 14px;
+      padding: 12px;
+      box-sizing: border-box;
+    }
+    #panel h2 {
+      margin: 0 0 10px;
+      font-size: 18px;
+    }
+    #panel h3 {
+      margin: 12px 0 6px;
+      font-size: 14px;
+    }
+    #panel label {
+      display: block;
+      font-size: 12px;
+      margin-bottom: 4px;
+    }
+    #panel #apiBaseInput {
+      width: 100%;
+      box-sizing: border-box;
+      padding: 6px 8px;
+      font-size: 13px;
+    }
+    #panel #highVillagesList {
+      margin: 0 0 8px;
+      padding-left: 18px;
+    }
+    #panel #sendAlertBtn {
+      padding: 8px 14px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    #panel #alertFeedback {
+      margin: 6px 0 0;
+      font-size: 12px;
+    }
+    #panel #helplineBox {
+      padding: 8px;
+      border-radius: 4px;
+      background: #f3f4f6;
+      font-weight: 600;
+      font-size: 13px;
+    }
+    #panel .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+    }
+    #panel table {
+      width: 100%;
+      border-collapse: collapse;
+      table-layout: fixed;
+      font-size: 12px;
+      text-align: left;
+    }
+    #panel th,
+    #panel td {
+      padding: 6px 4px;
+      border-bottom: 1px solid #d1d5db;
+      word-break: break-word;
+      vertical-align: top;
+    }
+    #panel th {
+      font-weight: 700;
+      background: #f9fafb;
+    }
+  </style>
+  <h2>Alert &amp; Status Panel</h2>
+
+  <label for="apiBaseInput">Backend URL (ngrok):</label>
+  <input id="apiBaseInput" type="text" placeholder="https://xxxx.ngrok-free.app" />
+
+  <div class="panel-section">
+    <h3>High-Risk Villages</h3>
+    <ul id="highVillagesList"></ul>
+    <button id="sendAlertBtn" type="button">Send alert</button>
+    <p id="alertFeedback"></p>
+  </div>
+
+  <div class="panel-section">
+    <h3>108 Alerted</h3>
+    <div id="helplineBox">108 alerted – none yet</div>
+  </div>
+
+  <div class="panel-section">
+    <h3>Live Call Status</h3>
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Village</th>
+          <th>State</th>
+          <th>Tries</th>
+          <th>SMS sent</th>
+        </tr>
+      </thead>
+      <tbody id="statusTableBody"></tbody>
+    </table>
+  </div>
+</div>
 </div>
   <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
   <script src="app.js"></script>
